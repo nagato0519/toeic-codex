@@ -1,0 +1,4 @@
+interface:
+  display_name: "TOEIC Part 6 Generator"
+  short_description: "Create student-ready TOEIC Part 6 Markdown question files"
+  default_prompt: "TOEIC Part 6の問題を本番寄りの難易度で1セット作成し、TOEIC Part6ディレクトリにtest_question_XX.mdとして保存してください。見出しは日本語、設問番号は1始まり、解答・解説は正解と解説のみとし、解説には本文の手がかりと正誤理由を1本の本文にまとめて出力してください。"

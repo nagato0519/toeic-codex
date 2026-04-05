@@ -1,0 +1,4 @@
+interface:
+  display_name: "TOEIC Part 5 Generator"
+  short_description: "Create student-ready TOEIC Part 5 Markdown question files"
+  default_prompt: "TOEIC Part 5の問題を本番寄りの難易度で30問作成し、TOEIC Part5/Questionsディレクトリにtest_question_XX.mdとして保存してください。空欄はunderscore表記、見出しは日本語、解答・解説は正解と解説のみとし、解説には決定打と誤答理由を1本の本文にまとめて出力してください。"
